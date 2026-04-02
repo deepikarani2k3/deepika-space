@@ -1,0 +1,15 @@
+{
+  "name": "premium-dev-portfolio",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build:content": "npm run build --workspace @portfolio/content",
+    "dev:web": "npm run build:content && npm run dev --workspace @portfolio/web",
+    "dev:api": "npm run build:content && npm run start:dev --workspace @portfolio/api",
+    "build": "npm run build:content && npm run build --workspace @portfolio/api && npm run build --workspace @portfolio/web",
+    "lint": "npm run lint --workspace @portfolio/content && npm run lint --workspace @portfolio/api && npm run lint --workspace @portfolio/web"
+  }
+}
