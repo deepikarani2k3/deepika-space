@@ -39,13 +39,13 @@ export type CodingProfile = {
 
 export const siteConfig = {
   name: "Deepika Rani",
-  role: "Software Developer",
+  role: "Software Development Engineer",
   tagline: "Building scalable full-stack applications with strong backend systems, real-time architecture, and modern product experiences.",
   location: "Bengaluru, India",
   email: "deepikarani1812@gmail.com",
   phone: "+91 6205695787",
   shortBio:
-    "I am a software developer with internship experience in backend-heavy full-stack systems, real-time services, and scalable API design. I enjoy building reliable products using Node.js, NestJS, React, and MongoDB.",
+    "I am a software developer with experience in backend-heavy full-stack systems, real-time services, and scalable API design. I enjoy building reliable products using Node.js, NestJS, React, and MongoDB.",
   resumeUrl: "/DeepikaResume.pdf",
   socialLinks: {
     github: "https://github.com/deepikarani2k3",
@@ -212,7 +212,14 @@ export const codingProfiles: CodingProfile[] = [
 
 export const experienceTimeline: TimelineItem[] = [
   {
-    year: "Jan 2026 - Present",
+    year: "Apr 2026 - Present",
+    title: "Software Development Engineer",
+    subtitle: "Pulse",
+    description:
+      "Building product and platform features as an SDE, with a focus on reliable backend systems, scalable APIs, and polished user experiences."
+  },
+  {
+    year: "Jan 2026 - Apr 2026",
     title: "Software Engineer Intern",
     subtitle: "My Type",
     description:
@@ -237,7 +244,7 @@ export const experienceTimeline: TimelineItem[] = [
 export const terminalCommands = [
   {
     command: "whoami",
-    output: "A software developer with hands-on internship experience in backend-heavy systems, scalable APIs, and real-time application development."
+    output: "A software developer with experience in backend-heavy systems, scalable APIs, and real-time application development."
   },
   {
     command: "cat strengths.txt",

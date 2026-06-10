@@ -45,8 +45,8 @@ export class PortfolioContentService {
       lowerQuestion.includes("worked") ||
       lowerQuestion.includes("company")
     ) {
-      return `${siteConfig.name} has internship experience at ${experienceTimeline
-        .slice(0, 2)
+      return `${siteConfig.name} has experience at ${experienceTimeline
+        .slice(0, 3)
         .map((item) => item.subtitle)
         .join(" and ")}. The work focused on scalable backend services, REST APIs, real-time systems, and MongoDB-driven application development.`;
     }
@@ -65,6 +65,6 @@ export class PortfolioContentService {
       return `The best way to reach ${siteConfig.name} is ${siteConfig.email}, or through the contact form on the site.`;
     }
 
-    return `${siteConfig.name} is a ${siteConfig.role} based in ${siteConfig.location}, with internship experience in full-stack and backend engineering. The portfolio highlights real-time systems, scalable APIs, MongoDB-based applications, and projects like QuickChat and Food Delivery App.`;
+    return `${siteConfig.name} is a ${siteConfig.role} based in ${siteConfig.location}, with experience in full-stack and backend engineering. The portfolio highlights real-time systems, scalable APIs, MongoDB-based applications, and projects like QuickChat and Food Delivery App.`;
   }
 }

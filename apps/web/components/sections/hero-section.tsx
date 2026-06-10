@@ -37,7 +37,7 @@ export function HeroSection() {
               className="mb-5 inline-flex items-center gap-2 rounded-full border border-border/60 bg-surface/60 px-4 py-2 text-xs uppercase tracking-[0.24em] text-muted backdrop-blur-lg"
             >
               <Sparkles className="h-3.5 w-3.5 text-accent" />
-              Open to internships and entry-level opportunities
+              Building product systems and backend experiences
             </motion.div>
 
             <motion.h1
@@ -115,9 +115,9 @@ export function HeroSection() {
           >
             <div className="grid w-full max-w-xl gap-4 rounded-[2rem] border border-border/60 bg-surface/45 p-4 shadow-glow backdrop-blur-xl sm:grid-cols-3">
               {[
-                { label: "Experience level", value: "Internship" },
+                { label: "Current role", value: "SDE" },
                 { label: "Primary focus", value: "Full-Stack" },
-                { label: "Current goal", value: "Grow fast" }
+                { label: "Current goal", value: "Scale fast" }
               ].map((item, index) => (
                 <div
                   key={item.label}
